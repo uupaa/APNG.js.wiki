@@ -1,2 +1,3 @@
-- [Home](./Home)
-    - [API](./PNG)
+[Home](./Home)
+
+- [API](./PNG)
